@@ -6,7 +6,7 @@ public class Sample01 {
 		System.out.println("山田");
 		System.out.println(22);
 		System.out.println(23);
-		System.out.println("田町");
+		System.out.println("田町111");
 
 	}
 
